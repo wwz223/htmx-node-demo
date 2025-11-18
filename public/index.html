@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>HTMX Demo</title>
+    <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.8"></script>
+  </head>
+  <body style="padding: 40px; font-family: sans-serif">
+    <h1>htmx + Node.js Demo</h1>
+
+    <button
+      hx-post="/clicked"
+      hx-target="#result"
+      hx-swap="innerHTML"
+      style="padding: 10px 20px; cursor: pointer"
+    >
+      点我
+    </button>
+
+    <div
+      id="result"
+      style="margin-top: 20px; border: 1px solid #ddd; padding: 10px"
+    >
+      这里会显示 htmx 请求结果
+    </div>
+  </body>
+</html>
